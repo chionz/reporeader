@@ -1,0 +1,11 @@
+# Environments
+.venv/
+.env
+# Temp Folders
+temp/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RepoReader — Understand Any Repository</title>
+
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">RepoReader</div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span id="themeIcon">🌙</span>
+        <span id="themeLabel">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="container">
+    <section class="hero">
+      <h1>Read & Understand Any <br>
+        <span class="accent">
+          GitHub Repository
+        </span> 
+      </h1>
+      <p>
+        Turn complex repositories into something you can reason about.
+        Explore structure, understand intent, and chat with our AI when things get confusing.
+      </p>
+
+      <div class="card">
+        <div class="input-row">
+          <input type="url" placeholder="https://github.com/user/repository" />
+          <button>Analyze Repo</button>
+        </div>
+
+        <div class="options">
+          <span>• Private repos supported</span>
+          <span>• Large codebases</span>
+          <span>• AI-assisted Q&A</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="feature">
+        <h3>Structured Understanding</h3>
+        <p>
+          Automatically breaks down folders, files, and responsibilities so you don’t waste hours reading blindly.
+        </p>
+      </div>
+
+      <div class="feature">
+        <h3>Developer-First AI Chat</h3>
+        <p>
+          Ask focused questions about setup, architecture, or contribution points—without leaving the page.
+        </p>
+      </div>
+
+      <div class="feature">
+        <h3>Eye-Friendly by Default</h3>
+        <p>
+          A calm dark theme designed for long sessions. Switch to light mode anytime.
+        </p>
+      </div>
+    </section>
+
+    <!-- Chat Screen -->
+    <!-- <section class="chat-preview">
+      <h2>Ask the AI</h2>
+      <div class="chat-bubble">“What problem does this repository solve?”</div>
+      <div class="chat-bubble">“How do I run this project locally?”</div>
+      <div class="chat-bubble">“Where can I contribute as a beginner?”</div>
+    </section> -->
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    Built for developers who value clarity.
+  </footer>
+
+  <!-- Js Here -->
+  <script src="/static/js/theme-switcher.js"></script>
+</body>
+
+</html>
